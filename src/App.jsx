@@ -1,6 +1,6 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-import FeedbackForm from "./pages/FeedbackForm";
-import FeedbackDisplay from "./pages/FeedbackDisplay";
+import FeedbackForm from "./Pages/FeedbackForm";
+import FeedbackDisplay from "./Pages/FeedbackDisplay";
 
 function App() {
   return (
